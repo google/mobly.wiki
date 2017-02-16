@@ -1,5 +1,3 @@
-# Getting Started with Mobly
-
 **Mobly** is a Python-based test framework that specializes in
 supporting test cases that require multiple devices, complex environments, or
 custom hardware setups. Examples:
@@ -17,14 +15,14 @@ Mobly comes with a set of libs to control common devices like Android devices.
 
 While developed by Googlers, Mobly is not an official Google product.
 
-### What will I learn here?
+# What will I learn here?
 
 Writing and executing simple test cases that use Android devices. We are
 focusing on Android devices here since they are the most accessible devices.
 Mobly supports various devices and you can also use your own custom
 hardware/equipment.
 
-### Setup Requirements
+# Setup Requirements
 
 *   A computer with 2 USB ports (or a USB hub).
 *   Mobly package and its system dependencies installed on the computer.
@@ -41,31 +39,7 @@ It can be built like a regular system app with `mm` commands. It needs to be
 signed with the build you use on your Android devices.
 
 
-### __System dependencies__
-  - adb (1.0.36+ recommended)
-  - python2.7 or python3.4+
-  - python-setuptools
-
-**If you use Python3, use `pip3` and `python3` (or python3.x) accordingly
-throughout this tutorial.**
-
-### Installation
-
-Mobly is compatible with both python 3.4+ and python 2.7.
-
-You can install the released package from pip
-```
-$ pip install mobly
-```
-or download the source to use the bleeding edge:
-```
-$ python setup.py install
-```
-You may need `sudo` for the above commands if your system has certain permission
-restrictions.
-
-
-## Example 1: Hello World!
+# Example 1: Hello World!
 
 Let's start with the simple example of posting "Hello World" on the Android
 device's screen. Create the following files:
@@ -129,7 +103,7 @@ particular devices by serial number and attach extra attributes to the object:
 ]
 ```
 
-## Example 2: Invoking specific test case
+# Example 2: Invoking specific test case
 
 We have multiple tests written in a test script, and we only want to execute
 a subset of them.
@@ -177,7 +151,7 @@ execution order, shown below:
 Toast notifications appear on your device's screen in the following order:
 "Goodbye!", "Hello World!", "Goodbye!".
 
-## Example 3: User parameters
+# Example 3: User parameters
 
 You could specify user parameters to be passed into your test class in the
 config file.
@@ -211,7 +185,7 @@ In the test script, you could access the user parameter:
       self.dut.sl4a.makeToast("I'm not hungry.")
 ```
 
-## Example 4: Multiple Test Beds
+# Example 4: Multiple Test Beds
 
 Multiple test beds can be configured in one configuration file.
 
@@ -245,7 +219,7 @@ A "Hello World!" and a "Goodbye!" toast notification appear on your device's
 screen.
 
 
-## Example 5: Test with Multiple Android devices
+# Example 5: Test with Multiple Android devices
 
 In this example, we use one Android device to discover another Android device
 via bluetooth. This test demonstrates several essential elements in test
@@ -354,7 +328,7 @@ the number of RPCs sent to each Android device to just two:
 There's potentially a lot more we could do to write a thorough test (e.g., check
 the hardware address, see whether we can pair devices, transfer files, etc.).
 
-### Event Dispatcher
+# Event Dispatcher
 
 You'll notice above that we've used `self.{device_alias}.ed.pop_event()`. The
 `ed` attribute of an Android device object is an EventDispatcher, which provides
