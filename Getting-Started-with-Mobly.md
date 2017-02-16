@@ -1,19 +1,4 @@
-**Mobly** is a Python-based test framework that specializes in
-supporting test cases that require multiple devices, complex environments, or
-custom hardware setups. Examples:
-
-*   P2P data transfer between two devices
-*   Conference calls across three phones
-*   Wearable device interacting with a phone
-*   Internet-Of-Things devices interacting with each other
-*   Testing RF characteristics of devices with special equipment
-
-Mobly can support many different types of devices and equipment, and it's easy
-to plug your own device or custom equipment/service into Mobly.
-
-Mobly comes with a set of libs to control common devices like Android devices.
-
-While developed by Googlers, Mobly is not an official Google product.
+Here's a quick tutorial on how to write Mobly tests.
 
 # What will I learn here?
 
@@ -37,7 +22,6 @@ project `<aosp>/external/sl4a`
 
 It can be built like a regular system app with `mm` commands. It needs to be
 signed with the build you use on your Android devices.
-
 
 # Example 1: Hello World!
 
