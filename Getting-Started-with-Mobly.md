@@ -231,7 +231,7 @@ writing, like logging and asserts.
 ```python
 from mobly import base_test
 from mobly import test_runner
-from mobly.controllerse import android_device
+from mobly.controllers import android_device
 
 class HelloWorldTest(base_test.BaseTestClass):
 
